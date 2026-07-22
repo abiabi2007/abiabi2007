@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋, I'm Abinaya
 
-<!--
-**abiabi2007/abiabi2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. Electronics and Communication Engineering (ECE) Student
 
-Here are some ideas to get you started:
+💻 Learning Java, Data Structures & Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently solving LeetCode problems
+
+📚 Interested in Software Development, Electronics, and Problem Solving
+
+## 🛠️ Skills
+- Java
+- HTML
+- CSS
+- Firebase
+- Git & GitHub
+
+## 🚀 Current Goals
+- Solve 100+ LeetCode Problems
+- Improve DSA Skills
+- Build Real-World Projects
+
+Thanks for visiting my profile! 😊
+
+
